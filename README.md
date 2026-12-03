@@ -161,7 +161,11 @@ Diuji dengan `python3 tools/route_check.py` (robot kinematik, tanpa Gazebo):
 | biru → hijau (default) | ±121 s | 74 m | 10/10 | 0,43 m | Tidak ada |
 | hijau → biru | ±129 s | 79 m | 10/10 | 0,26 m (kotak biru) | Tidak ada |
 
-> Tambahkan di sini tangkapan layar Gazebo dan RViz dari komputer Anda (simpan di `docs/images/`).
+### Tampilan simulasi
+
+![Simulasi di Gazebo (kiri) dan RViz (kanan)](docs/images/simulasi.png)
+
+*Gazebo (kiri) dan RViz (kanan). Robot sudah memotret kotak biru dan hijau, jalur A\* berwarna oranye.*
 
 ## 🗺️ Mengubah layout lapangan
 
